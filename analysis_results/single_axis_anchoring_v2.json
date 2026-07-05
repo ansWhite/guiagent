@@ -1,0 +1,78 @@
+{
+  "qwen3vl": {
+    "model": "qwen3vl",
+    "total": 1581,
+    "n_fail": 728,
+    "category_counts": {
+      "col_correct_row_wrong": 104,
+      "both_wrong": 396,
+      "row_correct_col_wrong": 228
+    },
+    "category_ratio": {
+      "row_correct_col_wrong": 0.3131868131868132,
+      "col_correct_row_wrong": 0.14285714285714285,
+      "both_wrong": 0.5439560439560439,
+      "parse_fail": 0.0
+    },
+    "single_axis_anchoring_ratio": 0.45604395604395603,
+    "icon_share_of_single_axis_failures": 0.5240963855421686,
+    "by_type": {
+      "icon": {
+        "total_failures": 432,
+        "category_counts": {
+          "col_correct_row_wrong": 42,
+          "both_wrong": 258,
+          "row_correct_col_wrong": 132
+        },
+        "single_axis_anchoring_ratio": 0.4027777777777778
+      },
+      "text": {
+        "total_failures": 296,
+        "category_counts": {
+          "both_wrong": 138,
+          "row_correct_col_wrong": 96,
+          "col_correct_row_wrong": 62
+        },
+        "single_axis_anchoring_ratio": 0.5337837837837838
+      }
+    }
+  },
+  "qwen3_5": {
+    "model": "qwen3_5",
+    "total": 1581,
+    "n_fail": 705,
+    "category_counts": {
+      "col_correct_row_wrong": 131,
+      "both_wrong": 335,
+      "row_correct_col_wrong": 239
+    },
+    "category_ratio": {
+      "row_correct_col_wrong": 0.33900709219858155,
+      "col_correct_row_wrong": 0.18581560283687942,
+      "both_wrong": 0.475177304964539,
+      "parse_fail": 0.0
+    },
+    "single_axis_anchoring_ratio": 0.524822695035461,
+    "icon_share_of_single_axis_failures": 0.4864864864864865,
+    "by_type": {
+      "icon": {
+        "total_failures": 397,
+        "category_counts": {
+          "col_correct_row_wrong": 38,
+          "both_wrong": 217,
+          "row_correct_col_wrong": 142
+        },
+        "single_axis_anchoring_ratio": 0.4534005037783375
+      },
+      "text": {
+        "total_failures": 308,
+        "category_counts": {
+          "both_wrong": 118,
+          "row_correct_col_wrong": 97,
+          "col_correct_row_wrong": 93
+        },
+        "single_axis_anchoring_ratio": 0.6168831168831169
+      }
+    }
+  }
+}

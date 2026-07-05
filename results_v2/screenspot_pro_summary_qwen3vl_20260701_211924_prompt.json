@@ -1,0 +1,219 @@
+{
+  "benchmark": "screenspot_pro",
+  "model_type": "qwen3vl",
+  "overall_acc": 0.4939911448450348,
+  "text_acc": 0.631525076765609,
+  "icon_acc": 0.271523178807947,
+  "total": 1581,
+  "correct": 781,
+  "by_task": [
+    {
+      "task": "android_studio_macos",
+      "total": 80,
+      "correct": 43,
+      "avg_acc": 0.5375,
+      "text_acc": 0.7222222222222222,
+      "icon_acc": 0.38636363636363635
+    },
+    {
+      "task": "autocad_windows",
+      "total": 34,
+      "correct": 14,
+      "avg_acc": 0.4117647058823529,
+      "text_acc": 0.5185185185185185,
+      "icon_acc": 0.0
+    },
+    {
+      "task": "blender_windows",
+      "total": 71,
+      "correct": 27,
+      "avg_acc": 0.38028169014084506,
+      "text_acc": 0.42857142857142855,
+      "icon_acc": 0.2
+    },
+    {
+      "task": "davinci_macos",
+      "total": 44,
+      "correct": 24,
+      "avg_acc": 0.5454545454545454,
+      "text_acc": 0.7619047619047619,
+      "icon_acc": 0.34782608695652173
+    },
+    {
+      "task": "eviews_windows",
+      "total": 50,
+      "correct": 43,
+      "avg_acc": 0.86,
+      "text_acc": 0.8604651162790697,
+      "icon_acc": 0.8571428571428571
+    },
+    {
+      "task": "excel_macos",
+      "total": 64,
+      "correct": 29,
+      "avg_acc": 0.453125,
+      "text_acc": 0.5294117647058824,
+      "icon_acc": 0.15384615384615385
+    },
+    {
+      "task": "fruitloops_windows",
+      "total": 57,
+      "correct": 15,
+      "avg_acc": 0.2631578947368421,
+      "text_acc": 0.4230769230769231,
+      "icon_acc": 0.12903225806451613
+    },
+    {
+      "task": "illustrator_windows",
+      "total": 31,
+      "correct": 13,
+      "avg_acc": 0.41935483870967744,
+      "text_acc": 0.8333333333333334,
+      "icon_acc": 0.15789473684210525
+    },
+    {
+      "task": "inventor_windows",
+      "total": 70,
+      "correct": 20,
+      "avg_acc": 0.2857142857142857,
+      "text_acc": 0.3389830508474576,
+      "icon_acc": 0.0
+    },
+    {
+      "task": "linux_common_linux",
+      "total": 50,
+      "correct": 26,
+      "avg_acc": 0.52,
+      "text_acc": 0.6451612903225806,
+      "icon_acc": 0.3157894736842105
+    },
+    {
+      "task": "macos_common_macos",
+      "total": 65,
+      "correct": 29,
+      "avg_acc": 0.4461538461538462,
+      "text_acc": 0.5952380952380952,
+      "icon_acc": 0.17391304347826086
+    },
+    {
+      "task": "matlab_macos",
+      "total": 93,
+      "correct": 55,
+      "avg_acc": 0.5913978494623656,
+      "text_acc": 0.6351351351351351,
+      "icon_acc": 0.42105263157894735
+    },
+    {
+      "task": "origin_windows",
+      "total": 62,
+      "correct": 13,
+      "avg_acc": 0.20967741935483872,
+      "text_acc": 0.3157894736842105,
+      "icon_acc": 0.16279069767441862
+    },
+    {
+      "task": "photoshop_windows",
+      "total": 51,
+      "correct": 25,
+      "avg_acc": 0.49019607843137253,
+      "text_acc": 0.7307692307692307,
+      "icon_acc": 0.24
+    },
+    {
+      "task": "powerpoint_windows",
+      "total": 82,
+      "correct": 58,
+      "avg_acc": 0.7073170731707317,
+      "text_acc": 0.8421052631578947,
+      "icon_acc": 0.4
+    },
+    {
+      "task": "premiere_windows",
+      "total": 52,
+      "correct": 23,
+      "avg_acc": 0.4423076923076923,
+      "text_acc": 0.6071428571428571,
+      "icon_acc": 0.25
+    },
+    {
+      "task": "pycharm_macos",
+      "total": 78,
+      "correct": 38,
+      "avg_acc": 0.48717948717948717,
+      "text_acc": 0.7,
+      "icon_acc": 0.2631578947368421
+    },
+    {
+      "task": "quartus_windows",
+      "total": 45,
+      "correct": 14,
+      "avg_acc": 0.3111111111111111,
+      "text_acc": 0.7692307692307693,
+      "icon_acc": 0.125
+    },
+    {
+      "task": "solidworks_windows",
+      "total": 77,
+      "correct": 23,
+      "avg_acc": 0.2987012987012987,
+      "text_acc": 0.31746031746031744,
+      "icon_acc": 0.21428571428571427
+    },
+    {
+      "task": "stata_windows",
+      "total": 49,
+      "correct": 20,
+      "avg_acc": 0.40816326530612246,
+      "text_acc": 0.875,
+      "icon_acc": 0.3170731707317073
+    },
+    {
+      "task": "unreal_engine_windows",
+      "total": 35,
+      "correct": 21,
+      "avg_acc": 0.6,
+      "text_acc": 0.6551724137931034,
+      "icon_acc": 0.3333333333333333
+    },
+    {
+      "task": "vivado_windows",
+      "total": 80,
+      "correct": 45,
+      "avg_acc": 0.5625,
+      "text_acc": 0.6875,
+      "icon_acc": 0.375
+    },
+    {
+      "task": "vmware_macos",
+      "total": 41,
+      "correct": 30,
+      "avg_acc": 0.7317073170731707,
+      "text_acc": 0.84375,
+      "icon_acc": 0.3333333333333333
+    },
+    {
+      "task": "vscode_macos",
+      "total": 55,
+      "correct": 24,
+      "avg_acc": 0.43636363636363634,
+      "text_acc": 0.6060606060606061,
+      "icon_acc": 0.18181818181818182
+    },
+    {
+      "task": "windows_common_windows",
+      "total": 81,
+      "correct": 39,
+      "avg_acc": 0.48148148148148145,
+      "text_acc": 0.6470588235294118,
+      "icon_acc": 0.3617021276595745
+    },
+    {
+      "task": "word_macos",
+      "total": 84,
+      "correct": 70,
+      "avg_acc": 0.8333333333333334,
+      "text_acc": 0.927536231884058,
+      "icon_acc": 0.4
+    }
+  ]
+}
